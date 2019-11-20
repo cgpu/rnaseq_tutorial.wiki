@@ -1,0 +1,1 @@
+This wiki is a fork of [griffithlab/rnaseq_tutorial/wiki/IGV-Tutorial](https://github.com/griffithlab/rnaseq_tutorial/wiki/IGV-Tutorial#get-familiar-with-the-interface)
